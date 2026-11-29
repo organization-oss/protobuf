@@ -10,7 +10,7 @@
     "summary": "Review and freeze events/v1/dataset_updated.proto.",
     "expected_outcome": "The event has a stable shape.",
     "acceptance_criteria": [
-      "Fields map to contract-json",
+      "Fields map to json",
       "Compatibility note exists"
     ]
   },

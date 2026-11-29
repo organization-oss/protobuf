@@ -1,4 +1,4 @@
-# contract-proto
+# proto
 
 Pure protobuf/gRPC contract registry.
 
