@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "proto",
-  "organization": "gardusi-gustavo",
+  "organization": "organization-oss",
   "layer": 2,
   "kind": "contract",
   "visibility": "public",
